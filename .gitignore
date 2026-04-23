@@ -1,0 +1,13 @@
+# 환경 설정 (절대 올리지 마세요)
+.env
+
+# 가상환경
+venv/
+.venv/
+job-scraper-env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
